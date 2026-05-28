@@ -1,0 +1,6 @@
+{
+  "name": "UNICAVE",
+  "description": "Unicave is a premium campus social platform featuring student onboarding, a dynamic social feed (posts, likes, hypes, comments, OOTD polls), thrift marketplace, study lounge (Pomodoro timer, lo-fi radio, campus mixtapes), real-time DMs, token economy, and premium subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
